@@ -1,0 +1,13 @@
+font: http://font.sumomo.ne.jp/font_2.html
+color palette: https://coolors.co/palette/edede9-d6ccc2-f5ebe0-e3d5ca-d5bdaf
+other color reference: https://www.ifreesite.com/color/ ; http://www.wahart.com.hk/rgb.htm
+
+# Example script
+loop 2:
+    if left_way():
+        goleft()
+    elif right_way():
+        goright()
+    else:
+        godown(2)
+goright()
