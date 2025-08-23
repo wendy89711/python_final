@@ -1,8 +1,12 @@
 # python_final
 
-> Final project for a Python course. A desktop app built with Qt for Python (PyQt / PySide), featuring a main window, a map window, and a maze generator. **Its purpose is to help learners with no coding background grasp introductory programming concepts through gameplay. We also presented this project at a programming camp at Yilan Junior High School as representatives of the course.**
+> A desktop app built with Qt for Python (PyQt / PySide), featuring a main window, a map window, and a maze generator. **Its purpose is to help learners with no coding background grasp introductory programming concepts through gameplay.**
 
+## Demo
 
+![Project Demo](demo_image/UI_main.png)
+![Project Demo](demo_image/UI_map.png)
+![Project Demo](demo_image/UI_hint.png)
 
 ## How to run
 
