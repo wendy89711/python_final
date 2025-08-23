@@ -27,14 +27,15 @@ python_final/
 ├─ ScriptParser/           # Script/config parsing
 ├─ ui file/                # Qt Designer .ui files
 ├─ use for test/           # Test data
-├─ MainWindow.py           # Main window logic
-├─ MainWindowUI.py         # Main window UI (generated from .ui)
-├─ MapWindow.py            # Map window logic
-├─ MapWindowUI.py          # Map window UI (generated from .ui)
-├─ Maze_make.py            # Maze generation helpers/classes
-├─ WidgetComponents.py     # Shared/custom widgets & utilities
+├─ script/
+│   ├─ main.py                 # Entry point
+│   ├─ MainWindow.py           # Main window logic
+│   ├─ MainWindowUI.py         # Main window UI (generated from .ui)
+│   ├─ MapWindow.py            # Map window logic
+│   ├─ MapWindowUI.py          # Map window UI (generated from .ui)
+│   ├─ Maze_make.py            # Maze generation helpers/classes
+│   ├─ WidgetComponents.py     # Shared/custom widgets & utilities
 ├─ References.txt          # References/links
-├─ main.py                 # Entry point
 └─ README.md
 ```
 
